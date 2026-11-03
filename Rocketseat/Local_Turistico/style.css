@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+  color: #333;
+  background: #f5f4f0;
+  font-family: 'Open Sans:Regular', 'Open Sans', sans-serif;
+  font-synthesis: none;
+}
+
+main img {
+    width: 75%;
+    border-radius: 28px;
+}
+
+#busan1 {
+    margin-top: 40px;
+}
+
+#page {
+    box-sizing: border-box;
+    margin: 88px 80px 0;         /* margem de baixo: 137px → 0 */
+    padding: 24px 24px 0;        /* padding de baixo: 24px → 0 */
+    
+
+    
+}
+#line {
+    border-bottom: #D9D9D9 solid 2px;
+}
+
+#line2 {
+    border-bottom: #D9D9D9 solid 2px;
+    margin: 40px 0 40px;
+}
+
+h1 {
+  color: #1b1b1b;
+  font-size: 36px;
+  line-height: normal;
+}
+
+h2 {
+    font-size: 32px;
+}
+
+
+h1,
+h2,
+h3 {
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 700;
+  font-variation-settings: 'wdth' 100;
+}
+
+figure {
+    width: 50%;               /* o figure assume a largura que a imagem tinha */
+    margin: 0 auto;
+}
+
+figure img {
+    width: 100%;              /* a imagem agora preenche o figure */
+}
+
+figcaption {
+    text-align: center;       /* centraliza dentro da largura do figure = da imagem */
+    font-style: italic;
+    margin: 24px 0 40px;
+}
+
+
+.chamada {
+    color: #E1624F;
+    font-weight: bold;
+}
+
+#history .chamada {
+    margin: 64px 0 2px;       /* o ajuste só da segunda */
+}
+
+ #text-p {
+    margin: 8px 0 64px;
+ }
+
+ .text-secondary{
+    font-size:16px;
+    color: #333333;
+ }
+
+ol {
+    list-style: none;              /* desliga o número nativo */
+    counter-reset: destino;        /* cria um contador chamado "destino", começando em 0 */
+}
+
+.templo {
+    counter-increment: destino;    /* a cada <li>, o contador sobe 1 → 1, 2, 3... */
+}
+
+.templo h3 {
+    padding-left: 10px;
+    font-size: 28px;
+    margin: 20px 0 8px;
+}
+
+.templo h3::before {
+    content: counter(destino) ". ";
+}
+
+
+/* 2. "Bom para:" em negrito e colado na lista */
+.bom-para {
+    font-weight: bold;
+    margin: 20px 0 0;           /* pouco espaço embaixo: a lista fica grudada nele */
+    font-size: 16px;
+}
+
+.categorias {
+    list-style: none;            /* desliga a bolinha nativa */
+    padding-left: 4px;
+    margin: 0 0 48px;
+    
+}
+
+.categorias li {
+    color: #1a56a8;              /* o TEXTO fica azul */
+    font-weight: bold;           /* remova se não quiser negrito */
+    font-size: 16px;
+}
+
+.categorias li::before {
+    content: "•";                /* a bolinha, desenhada por nós */
+    color: black;                /* a bolinha PRETA, sobrescrevendo o azul herdado */
+    font-weight: normal;         /* mantém a bolinha com o peso normal */
+    margin-right: 4px;           /* o espaço entre a bolinha e o texto */
+}
+
+#casais{
+    color: #591B98;
+}
+
+#familias{
+    color: #E5245E;   
+}
+
+#orcamento{
+    color: #E95E10;    
+}
+
+#fechamento {
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    padding-bottom: 48px;
+    margin-top: 63px;
+}
+
+footer img {
+    width: 16px;
+    height: 16px;
+    vertical-align: middle;
+}
