@@ -6,7 +6,7 @@
 :root {
   color: #333;
   background: #f5f4f0;
-  font-family: 'Open Sans:Regular', 'Open Sans', sans-serif;
+  font-family: 'Open Sans', sans-serif;
   font-synthesis: none;
 }
 
@@ -56,7 +56,7 @@ h3 {
 }
 
 figure {
-    width: 50%;               /* o figure assume a largura que a imagem tinha */
+    width: 100%;              
     margin: 0 auto;
 }
 
@@ -74,6 +74,9 @@ figcaption {
 .chamada {
     color: #E1624F;
     font-weight: bold;
+    font-size: 16px;
+    line-height: 22px;
+    text-transform: uppercase;    /* o HTML continua em minúsculas */
 }
 
 #history .chamada {
@@ -96,6 +99,13 @@ ol {
 
 .templo {
     counter-increment: destino;    /* a cada <li>, o contador sobe 1 → 1, 2, 3... */
+}
+
+.templo img {
+    display: block;           /* tira o vãozinho de baixo da imagem */
+    width: 100%;
+    height: 350px;
+    object-fit: cover;        /* corta o excesso em vez de distorcer */
 }
 
 .templo h3 {
