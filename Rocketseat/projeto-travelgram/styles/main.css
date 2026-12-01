@@ -1,0 +1,12 @@
+main {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    padding-block: 24px;
+}
+
+main img {
+    flex: 1 1 250px;
+    height: 286px;
+    object-fit: cover;
+}
